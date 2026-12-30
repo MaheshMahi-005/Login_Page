@@ -1,0 +1,148 @@
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form * {
+  margin-top: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.page {
+  height: 100vh;
+  display: flex;
+  top:0;
+  justify-content: right;
+  align-items: center;
+  padding: 20px;
+  background-image: url("samurai-katana-warrior-immortal-sun-silhouette-black-3840x2160-7471.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.page:hover {
+  transition: 3ms ease-in-out;
+}
+.login-card {
+  padding: 70px;
+  border-radius: 15px;
+  background: hsla(0, 40%, 87%, 0.486);
+  box-shadow: 0 5px 5px rbga(0, 0, 0, 0.15);
+  opacity:0;
+  transform: translateZ(20px);
+  animation: fadeUp 0.8 ease-in forwards;
+  position: fixed;
+}
+
+.login h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form label {
+  display: block;
+  font:x-large;
+  font-weight: 400;
+  font-size: larger;
+  margin-bottom: 5px;
+  font-size: 15px;
+  color: hsl(0, 0%, 0%);
+}
+
+.form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1.5px solid hsl(177, 95%, 17%);
+  transition: 0.3s;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 18px;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  width: 100vm;
+  height: 40px;
+  padding: 0 50px 0 12px;
+  box-sizing: border-box;
+}
+
+.password-strength {
+  font-size: 12px;
+  margin-top: 6px;
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+.password-strength.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#level {
+  font-weight: 600;
+}
+.weak {
+  color: red;
+}
+
+.good {
+  color: orange;
+}
+
+.strong {
+  color: green;
+}
+
+.toggle {
+  position: absolute;
+  right: 15px;
+  top: 27%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  cursor: pointer;
+  color: #007bff;
+  user-select: none;
+}
+
+.form input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rbga(74, 144, 226, 0.2);
+}
+.form input:invalid:not(:placeholder-shown) {
+  border-color: red;
+}
+.from input:valid:not(:placeholder-shown) {
+  border-color: green;
+}
+.btn {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  background-color: black;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  /* box-shadow: 0 0 15px #077bff; */
+  background: rgb(255, 0, 0);
+  transform: translateY(-1px);
+}
+.btn active {
+  transform: scale(0.97);
+}

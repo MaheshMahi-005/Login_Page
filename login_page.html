@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head lang="en">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=display-width initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="login-card">
+        <h2>Login</h2>
+        <form class="form">
+          <label>Enter Username :</label>
+          <input type="text" placeholder="Username / Email" required />
+          <label>Enter Your Password :</label>
+          <div class="password-box">
+            <input
+              type="password"
+              id="password"
+              placeholder="Password"
+              required
+            />
+            <div class="password-strength" id="strengthBox">
+              <span id="strengthText">Strength:</span>
+              <span id="level"></span>
+            </div>
+            <span class="toggle" id="togglePwd"></span>
+          </div>
+
+          <button class="btn">Login</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
